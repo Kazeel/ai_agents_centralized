@@ -2,9 +2,21 @@
 name: ux-accessibility-audit
 description: Audit UI components, user flows, or frontend code for usability friction and WCAG 2.2 AA accessibility compliance. Use when reviewing UI/UX quality, accessibility, forms, navigation, or copy. Do NOT use for visual design (use ui-design-system), backend logic, performance optimization, or implementing new UI components.
 triggers:
-  - "accessibility", "a11y", "WCAG", "usability", "audit", "compliance"
-  - "screen reader", "keyboard navigation", "focus", "contrast", "color contrast"
-  - "form validation", "error recovery", "navigation", "cognitive load"
+  - "accessibility"
+  - "a11y"
+  - "WCAG"
+  - "usability"
+  - "audit"
+  - "compliance"
+  - "screen reader"
+  - "keyboard navigation"
+  - "focus"
+  - "contrast"
+  - "color contrast"
+  - "form validation"
+  - "error recovery"
+  - "navigation"
+  - "cognitive load"
 ---
 # UX & Accessibility (a11y) Audit Workflow
 
