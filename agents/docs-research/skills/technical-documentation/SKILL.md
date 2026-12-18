@@ -1,8 +1,11 @@
 ---
 name: technical-documentation
-description: Write and maintain READMEs, guides, API docs, runbooks, and architecture docs. Use when creating or improving documentation for developers, operators, or stakeholders.
+description: Write and maintain READMEs, guides, API docs, runbooks, and architecture docs. Use when creating or improving documentation for developers, operators, or stakeholders. Do NOT use for code implementation (use implement-feature), research synthesis (use deep-research-synthesis), or ADR writing (use adr-writer).
+triggers:
+  - "documentation", "README", "guide", "API docs", "runbook", "architecture docs"
+  - "technical writing", "onboarding docs", "reference docs", "changelog"
+  - "docs", "write docs", "improve docs", "document this"
 ---
-
 # Technical Documentation Workflow
 
 ## 1. Define Scope & Audience
