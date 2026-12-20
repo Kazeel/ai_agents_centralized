@@ -1,17 +1,6 @@
 ---
 name: adr-writer
 description: Write Architecture Decision Records (ADRs) to capture significant architectural decisions, their context, and consequences. Use when documenting decisions that are hard to reverse, have significant impact, affect multiple teams, or require preserving rationale. Do NOT use for general documentation (use technical-documentation), research (use deep-research-synthesis), or implementation planning.
-triggers:
-  - "ADR"
-  - "architecture decision"
-  - "architectural decision record"
-  - "document decision"
-  - "decision record"
-  - "rationale"
-  - "why we chose"
-  - "hard to reverse"
-  - "significant decision"
-  - "technology choice"
 ---
 # Architecture Decision Record (ADR) Workflow
 

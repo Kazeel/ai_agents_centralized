@@ -1,17 +1,6 @@
 ---
 name: code-review
 description: Perform a thorough, high-signal code review on diffs, pull requests, or files. Use when the user asks to review code, audit a PR, check changes, or find bugs before merging. Do NOT use for implementing features (use implement-feature), debugging (use debug-root-cause), or writing new code.
-triggers:
-  - "review"
-  - "audit"
-  - "check changes"
-  - "PR review"
-  - "pull request"
-  - "code review"
-  - "find bugs"
-  - "security audit"
-  - "before merging"
-  - "approve changes"
 ---
 # Code Review Workflow
 

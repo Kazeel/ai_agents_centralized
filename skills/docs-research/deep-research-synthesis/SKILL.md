@@ -1,22 +1,6 @@
 ---
 name: deep-research-synthesis
 description: Perform evidence-backed technical research and comparisons. Use when the user needs synthesis of options, vendor comparisons, architecture tradeoffs, or current-state analysis. Do NOT use for writing documentation (use technical-documentation), implementing features (use implement-feature), or making architectural decisions (use adr-writer).
-triggers:
-  - "research"
-  - "compare"
-  - "comparison"
-  - "evaluate"
-  - "analysis"
-  - "tradeoff"
-  - "vendor comparison"
-  - "technology choice"
-  - "architecture decision"
-  - "options"
-  - "deep research"
-  - "evidence"
-  - "benchmark"
-  - "pros and cons"
-  - "recommendation"
 ---
 # Deep Research & Synthesis Workflow
 

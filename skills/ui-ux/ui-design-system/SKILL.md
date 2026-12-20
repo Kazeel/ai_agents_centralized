@@ -1,24 +1,6 @@
 ---
 name: ui-design-system
 description: Design and build cohesive UI components, layouts, design tokens, and frontend interfaces. Use when creating screens, components, CSS/Tailwind styling, or improving visual design and UX flows. Do NOT use for accessibility audits (use ux-accessibility-audit), backend API design, database schema, or non-UI architecture decisions.
-triggers:
-  - "design"
-  - "UI"
-  - "component"
-  - "layout"
-  - "styling"
-  - "CSS"
-  - "Tailwind"
-  - "design system"
-  - "design tokens"
-  - "visual design"
-  - "UX flow"
-  - "screen"
-  - "frontend"
-  - "interface"
-  - "mockup"
-  - "prototype"
-  - "responsive"
 ---
 # UI & Design System Workflow
 

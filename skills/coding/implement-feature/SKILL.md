@@ -1,19 +1,6 @@
 ---
 name: implement-feature
 description: Implement new features, endpoints, modules, or structured refactors cleanly. Use when the user asks to build, add, integrate, or refactor code in a repository. Do NOT use for quick fixes, one-line changes, bug fixes (use debug-root-cause), or code reviews (use code-review).
-triggers:
-  - "implement"
-  - "build"
-  - "add"
-  - "create"
-  - "integrate"
-  - "refactor"
-  - "new feature"
-  - "new endpoint"
-  - "new module"
-  - "feature request"
-  - "acceptance criteria"
-  - "user story"
 ---
 # Implement Feature Workflow
 
