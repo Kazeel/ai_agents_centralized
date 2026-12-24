@@ -1,6 +1,6 @@
 ---
 name: debug-root-cause
-description: Investigate bugs, test failures, crashes, and unexpected behavior systematically. Use when troubleshooting errors, regressions, flaky tests, or stack traces. Do NOT use for implementing new features (use implement-feature), code reviews (use code-review), or when the issue is already understood and just needs a fix applied.
+description: Investigate bugs, test failures, crashes, and unexpected behavior systematically. Use when troubleshooting errors, regressions, flaky tests, or stack traces. Do NOT use for implementing new features (use implement-feature), code reviews (use ponytail-review), or when the issue is already understood and just needs a fix applied.
 ---
 # Root-Cause Debugging Workflow
 

@@ -1,6 +1,6 @@
 ---
 name: implement-feature
-description: Implement new features, endpoints, modules, or structured refactors cleanly. Use when the user asks to build, add, integrate, or refactor code in a repository. Do NOT use for quick fixes, one-line changes, bug fixes (use debug-root-cause), or code reviews (use code-review).
+description: Implement new features, endpoints, modules, or structured refactors cleanly. Use when the user asks to build, add, integrate, or refactor code in a repository. Do NOT use for quick fixes, one-line changes, bug fixes (use debug-root-cause), or code reviews (use ponytail-review). For "simplest possible solution" or YAGNI, see ponytail.
 ---
 # Implement Feature Workflow
 
