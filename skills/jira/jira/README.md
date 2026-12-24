@@ -279,12 +279,33 @@ jira me
 If neither CLI nor MCP is available:
 
 1. **Install jira CLI** (recommended):
+   
+   **macOS:**
    ```bash
    brew install ankitpokhrel/jira-cli/jira-cli
    jira init
    ```
+   
+   **Windows:**
+   1. Download the latest `jira-cli` Windows zip from:
+      <https://github.com/ankitpokhrel/jira-cli/releases>
+   
+   2. Extract the archive (e.g., `Expand-Archive jira_1.7.0_windows_x86_64.zip`).
+      Move `jira.exe` to a directory on your `PATH` (e.g., `C:\Users\<you>\.kilo\tools\jira\bin` or any folder in your PATH).
+   
+   3. Run `jira init` and follow the prompts:
+      - Select **Cloud** (most common) or **Local** for Jira Server/Data Center.
+      - Provide your Jira server URL.
+      - When prompted for auth type, accept **Basic** (default) or set `JIRA_AUTH_TYPE=bearer` for PAT, providing your `JIRA_API_TOKEN`.
+   
+   4. The CLI writes a config file (default `~/.jira.yaml`). You can scope configs per-project with `JIRA_CONFIG_FILE` or the `-c` flag:
+      ```bash
+      JIRA_CONFIG_FILE=./project-a/jira-config.yaml jira issue list
+      # or
+      jira issue list -c ./project-a/jira-config.yaml
+      ```
 
-2. **Or configure Atlassian MCP** in your MCP settings
+2. **Or configure Atlassian MCP** in your MCP settings with your Atlassian credentials. This enables access to `mcp__atlassian__*` tools.
 
 ## Reference Files
 

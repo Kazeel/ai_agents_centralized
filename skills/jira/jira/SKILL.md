@@ -162,8 +162,11 @@ To use Jira, you need one of:
 1. **jira CLI** (recommended):
    https://github.com/ankitpokhrel/jira-cli
 
-   Install: brew install ankitpokhrel/jira-cli/jira-cli
-   Setup:   jira init
+   Install (macOS): brew install ankitpokhrel/jira-cli/jira-cli
+   Install (Windows): download the Windows zip from the releases page,
+                      extract, put jira.exe on your PATH
+   Setup:   jira init   (Cloud or Local; provide server URL + API token)
+   Per-project configs: JIRA_CONFIG_FILE or `jira ... -c <file>`
 
 2. **Atlassian MCP**:
    Configure in your MCP settings with Atlassian credentials.
